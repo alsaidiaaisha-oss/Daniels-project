@@ -1,0 +1,554 @@
+<html>
+<br>
+
+<head>
+  <title> gotask1</title>
+  <link rel="style.css" href="style.css/"
+
+</head>
+<br>
+<h1> Infromation </h1>
+<p> new table</p>
+<table border="1px">
+  <thead>
+
+    <tr>
+      <th>ID</th>
+      <th>Name</th>
+      <th>Age</th>
+    </tr>
+  </thead>
+
+  <tr>
+    <td>1</td>
+    <td>Ali</td>
+    <td>40</td>
+
+
+  </tr>
+
+  <tr>
+    <td>2</td>
+    <td>aaisha</td>
+    <td>20</td>
+
+
+  </tr>
+  <tr>
+    <td>3</td>
+    <td>Ahmed</td>
+    <td>30</td>
+
+
+  </tr>
+</table>
+<body>
+<form>
+<table>
+<tr>
+      
+
+ <td><label for="Fullname"> Fullname:</label></td>
+  <td><input type="text" placeholder=" Enter your name" id = "Fullname" name="username"></td>
+ 
+</tr>
+<tr>
+      
+  <td><label for="Number"> Number:</label></td>
+  <td><input type="number" placeholder="Enter your number" id = "Number"name="Number" value="998+"></td>
+  
+     
+    </tr>
+
+    <tr>
+      
+  <td><label for="Age"> Age:</label></td>
+ <td> <input type="number" placeholder="Enter your Age" id ="Age"name="Age" min="20" max="80" required></td>
+  </tr>
+  <tr>
+
+  <td><label for="Email"> Email:</label></td>
+  <td><input type="email" placeholder="Enter your email" id ="Email" name="Email"></td>
+ 
+    </tr>
+
+    <tr>
+      
+   <td><label for="Password"> Password:</label></td>
+ <td><input type="password" placeholder="Enter your password" id ="" name=""></td>
+ 
+   </tr>
+   <tr>
+      
+  <td><label for="Cv"> Cv:</label></td>
+  <td><input type="file" placeholder="Choose your file" id = "Cv" name="Cv"></td>
+
+    
+    </tr>
+
+    <tr>
+     
+   <td><input type="date" name="date" id="date" min="2025-01-01" max="2025-12-31" required></td>
+  
+   
+    </tr>
+  </table>
+  <h6>Gender</h6>
+  <input type="radio"name="gender"id="Male" value="Male">Male
+  <label for="Male"> </label>
+ <br><br>
+ <input type="radio"name="gender" id="Female" value="Female">Female
+  <label for="Female"></label>
+  
+  <br><br>
+
+  <h6>Skills</h6>
+  <br>
+  <input type="checkbox" name="Skills" id="Skills" value="HTML">HTML
+  <label for="HTML"></label>
+  <br><br>
+  <input type="checkbox" name="Skills" id="Skills" value="Css">CSS
+  <label for="CSS"></label>
+  <br><br>
+  <input type="checkbox" name="Skills" id="Skills" value="JS">JS
+  <label for="JS"></label>
+   
+<br><br>
+<button>send</button>
+
+
+
+</form>
+
+
+
+
+
+
+
+
+
+
+
+<br>
+<br>
+<input type="radio" name="gender"> Male
+<input type="radio" name="gender"> Female
+<br>
+Name: <input type="text"><br><br>
+Email: <input type="email"><br><br>
+<input type="submit" value="Register">
+</form>
+<br>
+<label>Choose your country:</label>
+
+<select name="country">
+  <option value="OM">Oman</option>
+  <option value="AE">UAE</option>
+  <option value="SA">Saudi Arabia</option>
+</select>
+<br>
+<option>send</option>
+
+<img src="https://th.bing.com/th/id/OIP.Afq8_E_Klz-tqfmp4D7SogHaE7?w=297&h=198&c=7&r=0&o=7&pid=1.7&rm=3" </body>
+</body>
+</html>
+<html>
+<body>
+
+  <hi>Hello</hi>
+  <h2>word</h2>
+  <h2>word</h2>
+  <h2>word</h2>
+  <h2>word</h2>
+
+
+
+
+===================================================
+<html>
+  <head>
+    <title>Facebook Login</title>
+    <link rel="stylesheet"href="style.css">
+  </head>
+  <body>
+    <div class="one">
+
+  <div class="left">
+    <h1 class="logo">facebook</h1>
+    <p class="tagline">
+      Connect with friends and the world<br>
+      around you on Facebook.
+    </p>
+  </div>
+
+  <div class="right">
+    <div class="login-box">
+      <input type="text" placeholder="Email or phone number">
+      <input type="password" placeholder="Password">
+    </div>
+  </div>
+
+</div>
+
+
+    
+
+  </body>
+
+</html>
+csssss
+body {
+  margin: 0;
+  background-color: #f0f2f5;
+  font-family: Arial, sans-serif;
+}
+
+.one {
+
+  border: 2px solid red;
+
+
+}
+.left {
+  max-width: 400px;
+}
+.logo {
+  color: #1877f2;
+  font-size: 56px;
+  margin-bottom: 10px;
+}
+.tagline {
+  font-size: 24px;
+}
+
+.right {
+  text-align: center;
+}
+.login-box {
+  background: #fff;
+  width: 360px;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+.login-box input {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+
+-------
+
+ background-color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: inherit;
+
+
+.login-box button {
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: #1877f2;
+    color: white;
+    font-size: 16px;
+
+}
+
+.login-box button :hover {
+
+    background-color: #145dbf;
+}
+
+
+
+
+-------------------
+
+
+
+
+.Login-but {
+    width: 332px;
+    background: #1877f2;
+    color: #fff;
+    border: none;
+    font-size: 20px;
+    border-radius: 6px;
+   line-height: 48px;
+    padding:  0 16px;
+}
+
+
+
+.Password {
+    position: absolute;
+    right: 12px;
+    top: 14 px;
+    font-size: 16px;
+   
+}
+
+------------------------------------------------------
+
+html
+
+
+
+--------------------------------------------------------
+css
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    /*position: absolute;*/
+}
+.main{
+  height: 100vh;
+    background-color: #fff;
+    overflow: hidden;
+   /* width: 90px;*/
+    /*margin: 300px auto;*/
+    position: relative;
+    width: 100%;
+ 
+
+ 
+  
+
+}
+/*.main-img{
+     margin: 0 auto;
+     text-align: center;
+     margin-top: 50px;
+     position: absolute;
+     object-fit: cover;
+     top: 50%;
+     left: 50%;
+     color: #fff;
+     font-size: 40px;
+}*/
+
+.main-img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.main-text{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    text-align: center;
+    color: white;
+
+
+}
+.main-text h4{
+    font-size: 24px;
+    margin-bottom: 10px;
+
+}
+.main-text h1{
+     font-size: 64px;
+    margin-bottom: 20px;
+}
+.main-text p{
+    font-size: 18px;
+    max-width: 600px;
+}
+.navbar{
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 20px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+
+}
+.logo{
+    color: #fff;
+    font-size: 26px;
+}
+.nav-list{
+    list-style: none;
+    display: flex;
+
+}
+  
+    
+  
+
+ 
+
+  
+}
+
+
+---------------------------------------------------
+.who{
+    background-color: #fff;
+    min-height: 100vh;
+    padding-top: 120px;
+
+}
+  
+
+.who figure{
+    width: 48%;
+    height: 100%;
+    float: left;
+
+
+}
+.who  figure img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+ 
+}
+.who-details{
+    width: 48%;
+    float: right;
+}
+.who-details h3{
+    font-size: 28px;
+}
+.who-details p {
+    margin: 30px 0;
+    color: #686868;
+  
+    float: right;
+    
+----------------------------------
+
+
+.Baking{
+  background-color: white;
+  overflow: hidden;
+  padding: 50px 0;
+  text-align: center;
+}
+
+.Baking-header h2 {
+  margin-bottom: 20px;
+}
+
+.Baking-header p {
+  margin-bottom: 50px;
+
+  color: #686868;
+}
+
+.Baking-item {
+  width: 30%;
+  float: left;
+  margin-right: 3%;
+  text-align: center;
+}
+
+.Baking-item:last-child {
+  margin-right: 0;
+}
+
+.Baking-item figure {
+  width: 100%;
+  overflow: hidden;
+  border-radius: 0px;
+}
+
+.Baking-item figure img {
+  width: 100%;
+  height: 300px;
+
+}
+
+.Baking-item h3 {
+  margin-top: 10px;
+  margin-bottom: 10px;
+  color: #686868;
+}
+
+.baking-item p {
+  margin-bottom: 20px;
+  line-height: 1.6;
+  color: #686868;
+}
+
+.clear-float {
+  clear: both;
+    
+
+
+<i class="fa-solid fa-angle-right">
+
+.btn {  display: inline-block;  
+padding: 12px 25px;  
+text-decoration: none; 
+ font-size: 16px;  
+border-radius: 4px; 
+ margin: 0 7px;  
+transition: all 0.3s ease; 
+ cursor: pointer;}
+----
+.btn {  display: inline-block;  
+padding: 12px 25px;  
+text-decoration: none; 
+ font-size: 16px;  
+border-radius: 4px; 
+ margin: 0 7px;  
+transition: all 0.3s ease; 
+ cursor: pointer;}
+
+<i class="fa fa fa-map-o bg-color-accent"></i>
+
+------------------------------------
+
+ align-items
+flex-start: Items align to the top of the container.
+flex-end: Items align to the bottom of the container.
+center: Items align at the vertical center of the container.
+baseline: Items display at the baseline of the container.
+stretch: Items are stretched to fit the container.
+
+--------
+ justify-content 
+flex-start: Items align to the left side of the container.
+flex-end: Items align to the right side of the container.
+center: Items align at the center of the container.
+space-between: Items display with equal spacing between them.
+space-around: Items display with equal spacing around them.
+--------------------------------
+flex-direction
+row: Items are placed the same as the text direction.
+row-reverse: Items are placed opposite to the text direction.
+column: Items are placed top to bottom.
+column-reverse: Items are placed bottom to top.
+
+
+
+
+
+
+
+
+
+
+
+
+
+

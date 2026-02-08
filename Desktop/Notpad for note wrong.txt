@@ -1,0 +1,1 @@
+what is the different between (is null) and (= null) and not null : explain the different with example .
